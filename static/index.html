@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Catalog Ad Tool</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">AI Catalog Ad Tool</p>
+          <h1>Meta-ready catalog creatives from Shopify products</h1>
+        </div>
+        <div class="roleSwitch">
+          <button id="agencyRole" class="active">Agency</button>
+          <button id="clientRole">Client</button>
+        </div>
+      </header>
+
+      <section class="metrics">
+        <article><span>Products</span><strong id="productCount">0</strong></article>
+        <article><span>Selected</span><strong id="selectedCount">0</strong></article>
+        <article><span>Templates</span><strong>5</strong></article>
+        <article><span>Import source</span><strong id="importSource">demo</strong></article>
+      </section>
+
+      <section class="workspace">
+        <aside class="panel">
+          <div class="panelHeader">
+            <h2>Catalog</h2>
+            <button id="importProducts">Import Shopify</button>
+          </div>
+          <div class="filters">Filter-ready fields: collection, tag, price, stock</div>
+          <div id="productList" class="productList"></div>
+        </aside>
+
+        <section class="panel">
+          <div class="panelHeader">
+            <h2>Creative Builder</h2>
+            <button id="exportCsv">Export CSV</button>
+          </div>
+
+          <div id="templateGrid" class="templateGrid"></div>
+
+          <div class="formGrid">
+            <label>Brand name<input id="brandName" value="GrowthFrame Studio" /></label>
+            <label>Logo text<input id="logoText" value="GROWTHFRAME" /></label>
+            <label>Primary color<input id="primaryColor" type="color" value="#111827" /></label>
+            <label>Accent color<input id="secondaryColor" type="color" value="#facc15" /></label>
+            <label>Offer text<input id="offerText" value="Save 20% Today" /></label>
+            <label>CTA<input id="cta" value="Shop Now" /></label>
+          </div>
+
+          <textarea id="campaignNote">Manual Meta upload - June catalog test</textarea>
+          <div class="actions">
+            <button id="generateCopy">Generate AI Copy</button>
+            <button id="downloadBatch">Download Batch Images</button>
+          </div>
+          <div id="copyBox" class="copyBox hidden"></div>
+        </section>
+      </section>
+
+      <section class="previewBand">
+        <div class="panelHeader">
+          <h2>Selected Creative Queue</h2>
+          <span id="queueLabel">0 products ready for export</span>
+        </div>
+        <div id="creativeQueue" class="creativeQueue"></div>
+      </section>
+
+      <section class="workspace analytics">
+        <section class="panel">
+          <h2>Manual Performance Entry</h2>
+          <form id="performanceForm" class="formGrid">
+            <label>Product<select id="perfProduct"></select></label>
+            <label>Campaign<input id="campaignName" value="Manual Meta test" /></label>
+            <label>Spend<input id="spend" type="number" value="1000" /></label>
+            <label>Impressions<input id="impressions" type="number" value="10000" /></label>
+            <label>Clicks<input id="clicks" type="number" value="250" /></label>
+            <label>Purchases<input id="purchases" type="number" value="10" /></label>
+            <label>Revenue<input id="revenue" type="number" value="25000" /></label>
+            <button type="submit">Add Performance</button>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>Template Insights</h2>
+          <div id="insightList" class="insightList"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
